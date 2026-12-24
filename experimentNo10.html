@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase Website</title>
+    <link rel="stylesheet" href="./external.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">ShopEase</div>
+            <div class="menu" onclick="ToggleEvent()"></div>
+
+            <div class="links" id="navlinks">
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Categories</a>
+                <a href="#">Deals</a>
+                <a href="#">Contact</a>
+
+            </div>
+            <div class="right">
+                <a href="#">Cart</a>
+                <a href="#login"></a>
+
+            </div>
+        </nav>
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div>
+    <script> function toggleMenu() {
+        document.getElementById("navlinks").classList.toggle("show");
+    } 
+    </script>
+</body>
+</html>

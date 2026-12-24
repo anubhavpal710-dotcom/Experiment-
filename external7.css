@@ -1,0 +1,40 @@
+header{
+    display: block;
+    background-color: gainsboro;
+    text-align: center;
+}
+
+h2{
+    display: inline;
+}
+body{
+    box-sizing: border-box;
+    height: 200px;
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+    border:1px solid black;
+}
+a{
+    display: block;
+    text-decoration: none;
+    padding: 10px;
+    margin: auto;
+}
+.first{
+    float: left;
+    margin: 5px;
+    
+}
+.second{
+    float: left;
+    margin: 5px;
+    display: block;
+    
+}
+.clear{
+    clear: both;
+}
+nav{
+    display: flex;
+}

@@ -1,0 +1,58 @@
+body{
+    background-color: aliceblue;
+    font-family: Arial;
+}
+.outer{
+    width: 80%;
+    margin: auto;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.outer h1{
+        background-color: black;
+        color: white;
+        padding: 15px;
+        text-align: center;
+}
+
+.inner{
+    background-color: white;
+    width: 300px;
+    padding: 15px;
+    margin: 30px;
+    border: 2px solid grey;
+    border-radius: 2%;
+}
+
+
+.inner img{
+    width: 250px;
+    height: 180px;
+}
+
+.inner h2{
+    color: black;
+    font size: 20px;
+
+}
+ 
+p{
+    color: grey;
+}
+
+h3{
+    color: green;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+}
+
+strike{
+    color: grey;
+}
